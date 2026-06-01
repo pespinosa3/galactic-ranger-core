@@ -1,3 +1,5 @@
+### PABLO ESPINOSA PÉREZ
+### Examen Final Entornos de Desarrollo
 # 🚀 Galactic Ranger Engine - Motor Core 2D
 
 ## 1. Título y Temática Elegida
