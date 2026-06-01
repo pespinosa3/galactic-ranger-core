@@ -6,7 +6,9 @@ public class Main {
         System.out.println("=== INICIANDO GALACTIC RANGER ENGINE (MODO IA AVANZADA) ===\n");
 
         MotorJuego motor = new MotorJuego();
-        InputManager input = new InputManager(motor);
+
+        //esta linea ya no la necesito, es una pequeña correccion que le he hecho a la IA, ahora volveré a hacer el git add, commit y push del main
+        //InputManager input = new InputManager(motor);
 
         // El jugador empieza en (0,0) y el enemigo en (3,3) 
         // Como la distancia es corta (3 casillas), entrará en su rango de visión (5 casillas)
