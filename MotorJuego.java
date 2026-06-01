@@ -60,12 +60,17 @@ public class MotorJuego {
      */
     public void actualizar() {
         if (estadoActual != Estado.JUGANDO) {
-            return; // Si estamos en pausa o menú, el mundo se congela
+            return; 
         }
 
         System.out.println("\n--- Frame de Actualización ---");
         for (EntidadVideojuego e : entidades) {
             e.actualizar();
+            
+            // Si la entidad es un enemigo, evaluamos su IA avanzada
+            if (e instanceof Enemigo) {
+                ((Enemigo) e).evaluarComportamiento(jugadorActual);
+            }
         }
         verificarColisiones();
     }
